@@ -1,0 +1,1 @@
+"use client"; export default function Erro({ reset }: { reset: () => void }) { return <div role="alert"><p>Não foi possível concluir a operação.</p><button onClick={reset}>Tentar novamente</button></div>; }
